@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.md
+.env
+.env.*
+learning guides/
+CHANGELOG.md
+ARCHITECTURE.md
+docker-compose.yml
+Dockerfile
+.dockerignore
